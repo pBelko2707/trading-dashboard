@@ -1,0 +1,10 @@
+{
+  "Header": {
+    "language": "en",
+    "nav": {
+      "simulator": "Simulator",
+      "markets": "Markets",
+      "statistics": "Statistics"
+    }
+  }
+}

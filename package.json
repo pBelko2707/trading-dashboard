@@ -2,24 +2,42 @@
   "name": "trading-dashboard",
   "version": "0.1.0",
   "private": true,
+  "homepage": "https://pbelko2707.github.io/trading-dashboard",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "build:static": "next build && next export",
+    "predeploy": "npm run build:static",
+    "deploy": "gh-pages -d out"
   },
   "dependencies": {
+    "@emotion/react": "^11.11.0",
+    "@emotion/styled": "^11.11.0",
+    "@mui/icons-material": "^5.14.0",
+    "@mui/material": "^5.14.0",
+    "@mui/x-date-pickers": "^8.19.0",
+    "date-fns": "^4.1.0",
+    "dayjs": "^1.11.19",
+    "mobx": "^6.10.0",
+    "mobx-react-lite": "^4.0.0",
     "next": "16.0.3",
+    "next-intl": "^4.5.5",
     "react": "19.2.0",
-    "react-dom": "19.2.0"
+    "react-dom": "19.2.0",
+    "styled-components": "^6.1.19"
   },
   "devDependencies": {
+    "@svgr/webpack": "^8.1.0",
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
     "babel-plugin-react-compiler": "1.0.0",
     "eslint": "^9",
     "eslint-config-next": "16.0.3",
-    "typescript": "^5"
+    "prettier": "^3.6.2",
+    "typescript": "^5",
+    "gh-pages": "^6.1.1"
   }
 }

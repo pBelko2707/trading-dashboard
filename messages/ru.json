@@ -1,0 +1,11 @@
+{
+  "Header": {
+    "language": "ru",
+    "nav": {
+      "simulator": "Симулятор",
+      "markets": "Рынки",
+      "statistics": "Статистика"
+    }
+  }
+}
+
